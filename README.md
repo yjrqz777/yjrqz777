@@ -1,6 +1,6 @@
 # Hi, I'm yjrqz777 👋
 
-**嵌入式软件工程师（Embedded Software Engineer）**  
+**电子工程师（Embedded Software Engineer）**  
 单片机（MCU）， **Embedded Linux / OpenWrt / 路由与边缘网关** 底层系统与网络协议实践。
 
 * 🔧 **核心方向**：嵌入式 C/C++、Embedded Linux 启动链与裁剪、OpenWrt 路由/网关开发、MCU 底层驱动与软硬联调
