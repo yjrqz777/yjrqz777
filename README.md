@@ -1,3 +1,21 @@
+# Hi, I'm yjrqz777 👋
+
+**嵌入式软件工程师（Embedded Software Engineer）**  
+单片机（MCU）， **Embedded Linux / OpenWrt / 路由与边缘网关** 底层系统与网络协议实践。
+
+* 🔧 **核心方向**：嵌入式 C/C++、Embedded Linux 启动链与裁剪、OpenWrt 路由/网关开发、MCU 底层驱动与软硬联调
+* 📝 **技术博客**：[yjrqz777.eu.org](https://yjrqz777.eu.org/)（累计 47+ 篇嵌入式与 OpenWrt 实践笔记）
+* 🎯 **当前实践**：基于 **MT7621A + OpenWrt** 搭建多协议边缘智能网关（DTS / DSA / HWNAT 压测 / `ubus` + `procd` + `UCI` / MCU 协处理器联动）
+
+## 🛠 技术栈
+| 领域 | 常用技术与工具 |
+|---|---|
+| **编程语言** | C（主力）、C++、Shell、Python、C#（效率工具） |
+| **嵌入式 Linux & 网通** | OpenWrt（编译 / Package / UCI / ubus / procd / netifd）、U-Boot、initramfs、设备树（DTS）、TCP/IP、Socket、`tcpdump` / Wireshark |
+| **MCU 与实时系统** | STM32（含 H7 系列）、FreeRTOS、CherryUSB、SEGGER RTT、UART / SPI / I2C / PWM、示波器/逻辑分析仪硬件联调 |
+| **工程与工具链** | Linux、交叉编译（`mipsel-linux-gnu` / `arm-none-eabi`）、Makefile / CMake、Git、VS Code、Qt |
+
+
 <div align="center">
   <img src="https://raw.githubusercontent.com/yjrqz777/yjrqz777/output/github-contribution-grid-snake.svg" alt="contribution grid snake" />
 </div>
